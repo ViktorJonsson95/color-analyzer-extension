@@ -1,4 +1,4 @@
-![Preview](screenshot.png)
+![Preview](preview.png)
 
 # Color Analyzer (Chrome Extension)
 
