@@ -1,4 +1,4 @@
-![Preview](preview.png)
+[![Preview](docs/portfolio-preview.webp)](preview.png)
 
 # Color Analyzer (Chrome Extension)
 
